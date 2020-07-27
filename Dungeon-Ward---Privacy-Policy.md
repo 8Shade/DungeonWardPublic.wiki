@@ -1,4 +1,3 @@
-# DungeonWard
 This page describes the privacy policy required by Google Play for a game Dungeon Ward.
 
 ## Privacy policy:
