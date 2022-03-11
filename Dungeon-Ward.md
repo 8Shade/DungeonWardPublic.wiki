@@ -11,6 +11,7 @@ The app is using Facebook Audience Network, to see which information it collects
 https://www.facebook.com/policy.php
 
 **Do Not Sell My Personal Information**
+
 To opt-out from Admob personalized ads, you can follow:
 https://adssettings.google.com/authenticated
 
