@@ -1,8 +1,7 @@
 This page describes the privacy policy required by Google Play for the game Dungeon Ward.
 
 ## Privacy policy:
-App is using Admob, to see which information it collects or uses, you can check:
-
+The app is using Admob, to see which information it collects or uses, you can check:
 https://policies.google.com/privacy
 
 The app is also using Unity analytics, to see information that is used by it or to opt-out, check:
