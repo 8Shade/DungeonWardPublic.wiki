@@ -14,6 +14,7 @@ https://www.facebook.com/policy.php
 
 To opt-out from Admob personalized ads, you can follow:
 https://adssettings.google.com/authenticated
+https://safety.google/privacy/ads-and-data/
 
 To opt-out from Facebook Audience Network personalized ads, you can follow:
 https://www.facebook.com/adpreferences/ad_settings/?entry_product=account_settings_menu
